@@ -1,0 +1,20 @@
+{
+  "name": "tomlkit",
+  "package": "tomlkit",
+  "version": "1.0.0",
+  "title": "مكتبة tomlkit — TOML مع حفظ التنسيق للغة APL",
+  "description": "TOML مع حفظ التنسيق. كلمات عربية للغة APL تلف حزمة tomlkit.",
+  "entry": "tomlkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tomlkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tomlkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tomlkit"
+}
