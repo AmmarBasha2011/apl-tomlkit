@@ -48,8 +48,6 @@ TOMLKIT_FUNCS = {
     "تومل_كيت_تومل_ملف_TOML_ملف_اقرأ": "tomlkit.toml_file.TOMLFile.read",
     "تومل_كيت_تومل_ملف_TOML_ملف_اكتب": "tomlkit.toml_file.TOMLFile.write",
     "تومل_كيت_ساورك_ساورك": "tomlkit.source.Source",
-    "تومل_كيت_ساورك_ساورك_ادفانك_ونتيل": "tomlkit.source.Source.advance_until",
-    "تومل_كيت_ساورك_ساورك_ادفانك_وهيل": "tomlkit.source.Source.advance_while",
     "تومل_كيت_ساورك_ساورك_استهلك": "tomlkit.source.Source.consume",
     "تومل_كيت_ساورك_ساورك_بارس_خطأ": "tomlkit.source.Source.parse_error",
     "تومل_كيت_ساورك_ساورك_ريسيت": "tomlkit.source.Source.reset",
@@ -199,12 +197,10 @@ TOMLKIT_CONSTS = {
     "تومل_كيت_بارسير_CTRL_I": "tomlkit.parser.CTRL_I",
     "تومل_كيت_بارسير_CTRL_J": "tomlkit.parser.CTRL_J",
     "تومل_كيت_بارسير_CTRL_M": "tomlkit.parser.CTRL_M",
-    "تومل_كيت_بارسير_بارسير_MAX_نيستينج_DEPTH": "tomlkit.parser.Parser.MAX_NESTING_DEPTH",
     "تومل_كيت_تومل_ملف_TYPE_تشيكينج": "tomlkit.toml_file.TYPE_CHECKING",
     "تومل_كيت_ساورك_ساورك_EOF": "tomlkit.source.Source.EOF",
     "تومل_كيت_عناصر_PY38": "tomlkit.items.PY38",
     "تومل_كيت_عناصر_TYPE_تشيكينج": "tomlkit.items.TYPE_CHECKING",
-    "تومل_كيت_كونتينير_TYPE_تشيكينج": "tomlkit.container.TYPE_CHECKING",
 }
 
 IMPORT_MODULES = ['tomlkit', 'tomlkit.api', 'tomlkit.container', 'tomlkit.exceptions', 'tomlkit.items', 'tomlkit.parser', 'tomlkit.source', 'tomlkit.toml_document', 'tomlkit.toml_file']
