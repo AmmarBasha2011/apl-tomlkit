@@ -24,7 +24,7 @@ pip install tomlkit
 
 ## الكلمات اللي بتضيفها
 
-**193 عنصراً عربياً** (الدوال: 181، الثوابت: 12).
+**189 عنصراً عربياً** (الدوال: 179، الثوابت: 10).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -67,8 +67,6 @@ pip install tomlkit
 | `تومل_كيت_تومل_ملف_TOML_ملف_اقرأ` | `tomlkit.toml_file.TOMLFile.read` | دالة |
 | `تومل_كيت_تومل_ملف_TOML_ملف_اكتب` | `tomlkit.toml_file.TOMLFile.write` | دالة |
 | `تومل_كيت_ساورك_ساورك` | `tomlkit.source.Source` | دالة |
-| `تومل_كيت_ساورك_ساورك_ادفانك_ونتيل` | `tomlkit.source.Source.advance_until` | دالة |
-| `تومل_كيت_ساورك_ساورك_ادفانك_وهيل` | `tomlkit.source.Source.advance_while` | دالة |
 | `تومل_كيت_ساورك_ساورك_استهلك` | `tomlkit.source.Source.consume` | دالة |
 | `تومل_كيت_ساورك_ساورك_بارس_خطأ` | `tomlkit.source.Source.parse_error` | دالة |
 | `تومل_كيت_ساورك_ساورك_ريسيت` | `tomlkit.source.Source.reset` | دالة |
@@ -215,9 +213,7 @@ pip install tomlkit
 | `تومل_كيت_بارسير_CTRL_I` | `tomlkit.parser.CTRL_I` | ثابت |
 | `تومل_كيت_بارسير_CTRL_J` | `tomlkit.parser.CTRL_J` | ثابت |
 | `تومل_كيت_بارسير_CTRL_M` | `tomlkit.parser.CTRL_M` | ثابت |
-| `تومل_كيت_بارسير_بارسير_MAX_نيستينج_DEPTH` | `tomlkit.parser.Parser.MAX_NESTING_DEPTH` | ثابت |
 | `تومل_كيت_تومل_ملف_TYPE_تشيكينج` | `tomlkit.toml_file.TYPE_CHECKING` | ثابت |
 | `تومل_كيت_ساورك_ساورك_EOF` | `tomlkit.source.Source.EOF` | ثابت |
 | `تومل_كيت_عناصر_PY38` | `tomlkit.items.PY38` | ثابت |
 | `تومل_كيت_عناصر_TYPE_تشيكينج` | `tomlkit.items.TYPE_CHECKING` | ثابت |
-| `تومل_كيت_كونتينير_TYPE_تشيكينج` | `tomlkit.container.TYPE_CHECKING` | ثابت |
